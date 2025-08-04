@@ -1,0 +1,11 @@
+Student Name: Nancy
+Roll Number: 24UGCSE135
+
+Marks:
+Math: 56.0
+Science: 89.0
+English: 57.0
+
+Total Marks: 202.0
+Average Marks: 67.33
+Grade: B
